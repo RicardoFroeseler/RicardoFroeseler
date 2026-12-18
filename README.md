@@ -22,8 +22,6 @@ I'm always exploring new technologies, improving my skills, and creating project
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="Python" />
 </div>
 
-</div>
-
 ### 🚀 What I'm Interested In
 
 - Software Development & Business Applications
@@ -37,11 +35,9 @@ I'm always exploring new technologies, improving my skills, and creating project
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=RicardoFroeseler&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=RicardoFroeseler&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RicardoFroeseler&layout=compact&theme=tokyonight&hide_border=true&langs_count=6"/>
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=RicardoFroeseler&theme=tokyo-night&hide_border=true"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RicardoFroeseler&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Most Used Languages" />
 
 </div>
 
