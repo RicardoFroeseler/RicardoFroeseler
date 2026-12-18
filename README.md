@@ -1,50 +1,54 @@
-<h2 align="center">Hi 👋, I'm Ricardo Froeseler</h2>
-<h3 align="center">A self-taught programmer in training designer by passion who loves games and drawings.😜</h3>
+# 👋 Hi, I'm Ricardo Froeseler
 
-###
+### 💻 Self-taught Software Developer | UI/UX Enthusiast | Technology & Design Lover
 
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="30" alt="figma logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" height="30" alt="flutter logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" height="30" alt="firebase logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" height="30" alt="dart logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="30" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="30" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="30" alt="php logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="30" alt="postgresql logo"  />
-</div>
+I'm a self-taught developer passionate about building software, solving problems, and turning ideas into practical solutions.
 
-###
+I enjoy working across different areas of development, from designing user interfaces to building applications, managing databases, and developing business solutions.
+
+I'm always exploring new technologies, improving my skills, and creating projects that combine functionality, performance, and good design.
+
+### 🛠️ Technologies & Tools
 
 <div align="center">
-  <img src="https://img.shields.io/static/v1?message=Youtube&logo=youtube&label=&color=FF0000&logoColor=white&labelColor=&style=for-the-badge" height="20" alt="youtube logo"  />
-  <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="20" alt="instagram logo"  />
-  <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="20" alt="discord logo"  />
-  <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="20" alt="gmail logo"  />
-  <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="20" alt="linkedin logo"  />
-  <img src="https://img.shields.io/static/v1?message=Codepen&logo=codepen&label=&color=000000&logoColor=white&labelColor=&style=for-the-badge" height="20" alt="codepen logo"  />
+
+**Languages & Frontend**
+
+<img src="https://skillicons.dev/icons?i=html,css,js,python"/>
+
+**Databases & Backend**
+
+<img src="https://skillicons.dev/icons?i=postgres,firebase,nodejs,php"/>
+
+**Tools & Design**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma"/>
+
 </div>
 
-###
+### 🚀 What I'm Interested In
+
+- Software Development & Business Applications
+- Database Design and Management
+- Web Development & Responsive Interfaces
+- Automation and System Integrations
+- UI/UX Design and User Experience
+- Exploring new technologies and building useful solutions
+
+### 📊 GitHub Statistics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=RicardoFroeseler&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=swift&locale=en&hide_border=false&order=1" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=RicardoFroeseler&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=swift&hide_border=false&order=2" height="150" alt="languages graph"  />
-  <img src="https://streak-stats.demolab.com?user=RicardoFroeseler&locale=en&mode=daily&theme=swift&hide_border=false&border_radius=5&order=3" height="280" alt="streak graph"  />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=RicardoFroeseler&radius=16&theme=react&area=true&order=5&hide_border=false&hide_title=false" height="250" alt="activity-graph graph"  />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=RicardoFroeseler&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RicardoFroeseler&layout=compact&theme=tokyonight&hide_border=true&langs_count=6"/>
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=RicardoFroeseler&theme=tokyo-night&hide_border=true"/>
+
 </div>
 
-###
+### 🎮 Beyond Code
+
+When I'm not coding, you'll probably find me playing video games, exploring digital art, experimenting with design, or learning something new.
+
+**Always learning. Always building.** 🚀
